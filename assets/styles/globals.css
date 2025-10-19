@@ -8,8 +8,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: poppins, sans-serif;
   --font-mono: var(--font-geist-mono);
+  --grid-template-columns: repeat(12, 1fr);
 }
 
 @media (prefers-color-scheme: dark) {
